@@ -1,0 +1,31 @@
+{
+  "name": "@allocr/verify",
+  "version": "0.1.0",
+  "description": "Check an Allocr price or alert against its signed Merkle root and on-chain commit, without trusting Allocr.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "bin": {
+    "allocr-verify": "src/cli.ts"
+  },
+  "exports": {
+    ".": "./src/verify.ts"
+  },
+  "scripts": {
+    "verify": "node src/cli.ts",
+    "test": "node --test test/*.test.ts",
+    "check": "tsc --noEmit"
+  },
+  "packageManager": "pnpm@10.26.2",
+  "dependencies": {
+    "@noble/curves": "2.5.0",
+    "@noble/hashes": "2.5.0",
+    "@noble/post-quantum": "0.8.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "typescript": "5.9.3"
+  }
+}
